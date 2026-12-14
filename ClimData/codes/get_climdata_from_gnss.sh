@@ -4,4 +4,5 @@ rsync -avz gnss@141.89.241.129:/home/gnss/argentina/clim_data/qt01 :/home/gnss/a
   :/home/gnss/argentina/clim_data/qt09 :/home/gnss/argentina/clim_data/qt10 :/home/gnss/argentina/clim_data/qt11 \
   :/home/gnss/argentina/clim_data/qt12 :/home/gnss/argentina/clim_data/qt13 :/home/gnss/argentina/clim_data/qt14 \
   :/home/gnss/argentina/clim_data/qt15 :/home/gnss/argentina/clim_data/qt16 :/home/gnss/argentina/clim_data/qt17 \
-  :/home/gnss/argentina/clim_data/qt18 /raid/nwarg/vacon/clim_data/
+  :/home/gnss/argentina/clim_data/qt18 :/home/gnss/argentina/clim_data/qt19 :/home/gnss/argentina/clim_data/qt20 \
+  :/home/gnss/argentina/clim_data/qt21 /raid/nwarg/vacon/clim_data/

@@ -82,6 +82,19 @@ stations6:
     alt: 18-La Hoyada
     btn_label: 18-La Hoyada
     url: '/ClimData/18_Hoyada_TempP_last10days.png'
+stations7:
+  - image_path: /ClimData/19_AntofagastadelaSierra_TempP_last10days.png
+    alt: 19-Antofagasta de la Sierra
+    btn_label: 19-Antofagasta de la Sierra
+    url: '/ClimData/_AntofagastadelaSierra_TempP_last10days.png'
+  - image_path: /ClimData/20_Antofalla_TempP_last10days.png
+    alt: 20-Antofalla
+    btn_label: 20-Antofalla
+    url: '/ClimData/_Antofalla_TempP_last10days.png'
+  - image_path: /ClimData/21_Gualfin_TempP_last10days.png
+    alt: 21-Gualfin
+    btn_label: 21-Gualfin
+    url: '/ClimData/_Gualfin_TempP_last10days.png'
 
 ---
 

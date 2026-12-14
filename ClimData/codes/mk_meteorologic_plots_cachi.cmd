@@ -57,3 +57,12 @@ python3 /raid/nwarg/vacon.github.io/ClimData/codes/read_meteorologic_data.py /ra
 cd /raid/nwarg/vacon.github.io/ClimData/
 python3 /raid/nwarg/vacon.github.io/ClimData/codes/read_meteorologic_data.py /raid/nwarg/vacon/clim_data/qt18/ "La Hoyada" 18_Hoyada /raid/nwarg/vacon.github.io/ClimData/
 
+cd /raid/nwarg/vacon.github.io/ClimData/
+python3 /raid/nwarg/vacon.github.io/ClimData/codes/read_meteorologic_data.py /raid/nwarg/vacon/clim_data/qt19/ "Antofagasta de la Sierra" 19_AntofagastadelaSierra /raid/nwarg/vacon.github.io/ClimData/
+
+cd /raid/nwarg/vacon.github.io/ClimData/
+python3 /raid/nwarg/vacon.github.io/ClimData/codes/read_meteorologic_data.py /raid/nwarg/vacon/clim_data/qt20/ "Antofalla" 20_Antofalla /raid/nwarg/vacon.github.io/ClimData/
+
+cd /raid/nwarg/vacon.github.io/ClimData/
+python3 /raid/nwarg/vacon.github.io/ClimData/codes/read_meteorologic_data.py /raid/nwarg/vacon/clim_data/qt21/ "Gualfin" 21_Gualfin /raid/nwarg/vacon.github.io/ClimData/
+

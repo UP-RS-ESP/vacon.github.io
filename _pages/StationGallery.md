@@ -83,6 +83,19 @@ stations6:
     alt: 18-La Hoyada
     btn_label: 18-La Hoyada
     url: '/images/18_LaHoyada.jpg'
+stations7:
+  - image_path: /images/19_AntofagastadelaSierra.jpg
+    alt: 19-Antofagasta de la Sierra
+    btn_label: 19-Antofagasta de la Sierra
+    url: '/images/19_AntofagastadelaSierra.jpg'
+  - image_path: /images/20_Antofalla.jpg
+    alt: 20-Antofalla
+    btn_label: 20-Antofalla
+    url: '/images/20_Antofalla.jpg'
+  - image_path: /images/21_Gualfin.jpg
+    alt: 21-Gualfin
+    btn_label: 21-Gualfin
+    url: '/images/21_Gualfin.jpg'
 
 
 ---
