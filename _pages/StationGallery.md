@@ -112,3 +112,5 @@ stations7:
 
 {% include feature_row id="stations6" type=center%}
 
+{% include feature_row id="stations7" type=center%}
+
