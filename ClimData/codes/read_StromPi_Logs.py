@@ -41,6 +41,9 @@ def plot_all_StromPiLog():
         "black",
         "goldenrod",
         "black",
+        "mediumslateblue",
+        "black",
+        "saddlebrown",
     ]
     now = datetime.datetime.now()
     now.replace(hour=0, minute=0, second=0, microsecond=0)
@@ -119,6 +122,9 @@ def plot_all_StromPiLog():
         "black",
         "goldenrod",
         "black",
+        "mediumslateblue",
+        "black",
+        "saddlebrown",
     ]
     now = datetime.datetime.now()
     now.replace(hour=0, minute=0, second=0, microsecond=0)
@@ -197,7 +203,10 @@ def plot_single_StromPiLog():
         "black",
         "goldenrod",
         "black",
-    ]
+        "mediumslateblue",
+        "black",
+        "saddlebrown",
+]    ]
     now = datetime.datetime.now()
     now = now.replace(hour=0, minute=0, second=0, microsecond=0)
     for i in range(len(station_name_unique)):
