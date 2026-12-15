@@ -206,7 +206,7 @@ def plot_single_StromPiLog():
         "mediumslateblue",
         "black",
         "saddlebrown",
-]    ]
+    ]
     now = datetime.datetime.now()
     now = now.replace(hour=0, minute=0, second=0, microsecond=0)
     for i in range(len(station_name_unique)):
